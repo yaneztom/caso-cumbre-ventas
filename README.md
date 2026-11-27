@@ -2,9 +2,14 @@
 
 Cumbre es una empresa de equipamiento outdoor con cinco sucursales en el sur de Chile, entre ellas Pucón, Puerto Varas y Coyhaique. A partir de su sábana de datos de ventas construí el mismo análisis en **Power BI** y en **Tableau**: dashboards de ventas, costo, utilidad y margen, y un set de hallazgos con recomendaciones para la gerencia.
 
-> 📸 *Agrega aquí capturas de los dashboards (guárdalas en la carpeta `capturas/`):*
-> `![Dashboard Power BI](capturas/powerbi_resumen.png)`
-> `![Dashboard Tableau](capturas/tableau_dashboard.png)`
+### Power BI: resumen
+![Dashboard Power BI: resumen](capturas/powerbi_resumen.png)
+
+### Power BI: análisis y hallazgos
+![Dashboard Power BI: análisis](capturas/powerbi_analisis.png)
+
+### Tableau
+![Dashboard Tableau](capturas/tableau_dashboard.png)
 
 ## Contenido
 
